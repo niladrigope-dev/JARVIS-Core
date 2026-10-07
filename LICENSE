@@ -1,0 +1,34 @@
+JARVIS-CORE
+PROPRIETARY SOFTWARE LICENSE
+
+Copyright (c) 2026 Niladri Gope
+
+All rights reserved.
+
+This software, its source code, documentation, architecture, designs,
+and associated materials are proprietary.
+
+Permission to access this repository does not grant permission to
+copy, publish, redistribute, sublicense, sell, commercially exploit,
+or create derivative works for redistribution from this project or
+substantial portions of its source code.
+
+Without prior written permission from the copyright holder, the
+following are prohibited:
+
+- redistribution of the source code;
+- publication or mirroring of the repository;
+- commercial distribution;
+- sublicensing;
+- incorporation of substantial portions into another product;
+- unauthorized derivative implementations based on proprietary
+  project material;
+- removal of copyright or proprietary notices.
+
+Third-party libraries and dependencies remain subject to their own
+licenses.
+
+Any rights not expressly granted by this license are reserved.
+
+The software is provided "as is", without warranty of any kind, to
+the maximum extent permitted by applicable law.
